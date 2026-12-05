@@ -965,6 +965,34 @@
         }
       }
     },
+    "Annuler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        }
+      }
+    },
     "Arrêter la radio" : {
       "localizations" : {
         "en" : {
@@ -1353,6 +1381,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "音量を上げる"
+          }
+        }
+      }
+    },
+    "Autorisez KEF Remote sur la page Last.fm ouverte dans votre navigateur." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow KEF Remote on the Last.fm page opened in your browser."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriza KEF Remote en la página de Last.fm abierta en tu navegador."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorizza KEF Remote nella pagina Last.fm aperta nel browser."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブラウザで開いたLast.fmのページでKEF Remoteを許可してください。"
           }
         }
       }
@@ -1749,6 +1805,90 @@
         }
       }
     },
+    "Clé d'API" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API key"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clave de API"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiave API"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APIキー"
+          }
+        }
+      }
+    },
+    "Collez votre clé d'API" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste your API key"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pega tu clave de API"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incolla la tua chiave API"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APIキーを貼り付け"
+          }
+        }
+      }
+    },
+    "Collez votre shared secret" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste your shared secret"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pega tu shared secret"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incolla il tuo shared secret"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared Secretを貼り付け"
+          }
+        }
+      }
+    },
     "Commandes" : {
       "localizations" : {
         "en" : {
@@ -1773,6 +1913,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "コントロール"
+          }
+        }
+      }
+    },
+    "Compte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカウント"
           }
         }
       }
@@ -1861,6 +2029,34 @@
         }
       }
     },
+    "Connexion à Last.fm…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecting to Last.fm…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conectando con Last.fm…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connessione a Last.fm…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmに接続中…"
+          }
+        }
+      }
+    },
     "Connexion…" : {
       "localizations" : {
         "en" : {
@@ -1941,6 +2137,62 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "消音（⌥⌘↓）"
+          }
+        }
+      }
+    },
+    "Créer une clé d'API Last.fm…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a Last.fm API key…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear una clave de API de Last.fm…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una chiave API Last.fm…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm APIキーを作成…"
+          }
+        }
+      }
+    },
+    "Dernière écoute envoyée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last scrobble"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Última reproducción enviada"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultimo ascolto inviato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最後に送信した再生"
           }
         }
       }
@@ -2109,6 +2361,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "デモ"
+          }
+        }
+      }
+    },
+    "Décochez les services qui envoient déjà vos écoutes eux-mêmes (par exemple Spotify relié à Last.fm)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uncheck services that already scrobble on their own (for example Spotify linked to Last.fm)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desmarca los servicios que ya envían tus reproducciones por sí mismos (por ejemplo, Spotify vinculado a Last.fm)."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deseleziona i servizi che inviano già i tuoi ascolti da soli (ad esempio Spotify collegato a Last.fm)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すでに自身でScrobbleしているサービス（Last.fmと連携したSpotifyなど）はチェックを外してください。"
           }
         }
       }
@@ -2393,6 +2673,34 @@
         }
       }
     },
+    "En attente d'envoi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting to be sent"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pendientes de envío"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In attesa di invio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "送信待ち"
+          }
+        }
+      }
+    },
     "En direct" : {
       "localizations" : {
         "en" : {
@@ -2561,6 +2869,62 @@
         }
       }
     },
+    "Enregistrer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        }
+      }
+    },
+    "Enregistré dans le Trousseau" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved in Keychain"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardado en el Llavero"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvato nel Portachiavi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーチェーンに保存済み"
+          }
+        }
+      }
+    },
     "Entrée : %@" : {
       "localizations" : {
         "en" : {
@@ -2585,6 +2949,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "入力：%@"
+          }
+        }
+      }
+    },
+    "Envoyer mes écoutes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrobble my listening"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar mis reproducciones"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia i miei ascolti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生履歴を送信"
           }
         }
       }
@@ -3037,6 +3429,34 @@
         }
       }
     },
+    "Identifiants lus dans LASTFM_API_KEY / LASTFM_API_SECRET (développement)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Credentials read from LASTFM_API_KEY / LASTFM_API_SECRET (development)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Credenciales leídas de LASTFM_API_KEY / LASTFM_API_SECRET (desarrollo)."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Credenziali lette da LASTFM_API_KEY / LASTFM_API_SECRET (sviluppo)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LASTFM_API_KEY / LASTFM_API_SECRET から読み込んだ認証情報（開発用）。"
+          }
+        }
+      }
+    },
     "Import impossible : fichier illisible" : {
       "localizations" : {
         "en" : {
@@ -3177,6 +3597,34 @@
         }
       }
     },
+    "J'ai autorisé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I've allowed it"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya lo he autorizado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ho autorizzato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "許可しました"
+          }
+        }
+      }
+    },
     "KEF Remote cherche les enceintes KEF sur le réseau local. Vous pouvez aussi saisir leur adresse IP dans les réglages." : {
       "localizations" : {
         "en" : {
@@ -3201,6 +3649,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "KEF RemoteはローカルネットワークでKEFスピーカーを探します。設定でIPアドレスを入力することもできます。"
+          }
+        }
+      }
+    },
+    "La clé d'API, le shared secret et la session restent dans le Trousseau de macOS. Seuls l'artiste, le titre, l'album et l'heure d'écoute sont envoyés, et uniquement quand ils sont fiables." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your API key, shared secret and session stay in the macOS Keychain. Only the artist, title, album and listening time are sent, and only when they are reliable."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La clave de API, el shared secret y la sesión se guardan en el Llavero de macOS. Solo se envían el artista, el título, el álbum y la hora de escucha, y únicamente cuando son fiables."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La chiave API, lo shared secret e la sessione restano nel Portachiavi di macOS. Vengono inviati solo artista, titolo, album e ora di ascolto, e solo quando sono affidabili."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APIキー、Shared Secret、セッションはmacOSのキーチェーンに保存されます。送信されるのはアーティスト、曲名、アルバム、再生時刻のみで、信頼できる場合に限られます。"
           }
         }
       }
@@ -3257,6 +3733,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "言語"
+          }
+        }
+      }
+    },
+    "Last.fm est désactivé en mode démo : aucune écoute n'est envoyée." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm is disabled in demo mode: nothing is scrobbled."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm está desactivado en modo demo: no se envía ninguna reproducción."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm è disattivato in modalità demo: nessun ascolto viene inviato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デモモードではLast.fmは無効です。再生は送信されません。"
           }
         }
       }
@@ -3789,6 +4293,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ラジオ局名"
+          }
+        }
+      }
+    },
+    "Non connecté" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not connected"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No conectado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non connesso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未接続"
           }
         }
       }
@@ -4857,6 +5389,34 @@
         }
       }
     },
+    "Rouvrir la page" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open the page again"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volver a abrir la página"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riapri la pagina"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ページを再度開く"
+          }
+        }
+      }
+    },
     "RÉESSAYER" : {
       "localizations" : {
         "en" : {
@@ -5221,6 +5781,90 @@
         }
       }
     },
+    "Se connecter à Last.fm" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect to Last.fm"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conectar con Last.fm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connetti a Last.fm"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmに接続"
+          }
+        }
+      }
+    },
+    "Se déconnecter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnect"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desconectar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnetti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続解除"
+          }
+        }
+      }
+    },
+    "Shared secret" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared secret"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared secret"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared secret"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared Secret"
+          }
+        }
+      }
+    },
     "Son coupé" : {
       "localizations" : {
         "en" : {
@@ -5357,6 +6001,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ソース"
+          }
+        }
+      }
+    },
+    "Sources concernées" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sources to scrobble"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fuentes incluidas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorgenti incluse"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対象のソース"
           }
         }
       }

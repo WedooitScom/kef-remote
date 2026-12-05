@@ -449,6 +449,34 @@
         }
       }
     },
+    "AirPlay, Chromecast, UPnP…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay, Chromecast, UPnP…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay, Chromecast, UPnP…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay, Chromecast, UPnP…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay、Chromecast、UPnP…"
+          }
+        }
+      }
+    },
     "Analogique" : {
       "localizations" : {
         "en" : {
@@ -501,6 +529,62 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "スピーカーが設定されていません"
+          }
+        }
+      }
+    },
+    "Autorisation Last.fm expirée : recommencez" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm authorization expired: please try again"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La autorización de Last.fm ha caducado: vuelve a intentarlo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorizzazione Last.fm scaduta: riprova"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmの認証が期限切れです。もう一度お試しください"
+          }
+        }
+      }
+    },
+    "Autorisation Last.fm pas encore accordée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm authorization not granted yet"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no se ha concedido la autorización de Last.fm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorizzazione Last.fm non ancora concessa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmの認証がまだ許可されていません"
           }
         }
       }
@@ -641,6 +725,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "クラシック"
+          }
+        }
+      }
+    },
+    "Clé d'API Last.fm refusée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm API key rejected"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clave de API de Last.fm rechazada"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiave API Last.fm rifiutata"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm APIキーが拒否されました"
           }
         }
       }
@@ -921,6 +1033,62 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTTPエラー %1$lld：%2$@"
+          }
+        }
+      }
+    },
+    "Erreur Last.fm %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm error %lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de Last.fm %lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errore Last.fm %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmエラー %lld"
+          }
+        }
+      }
+    },
+    "Erreur Last.fm %lld : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm error %1$lld: %2$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de Last.fm %1$lld: %2$@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errore Last.fm %1$lld: %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmエラー %1$lld：%2$@"
           }
         }
       }
@@ -1429,6 +1597,34 @@
         }
       }
     },
+    "Last.fm limite les envois : nouvel essai plus tard" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm is rate limiting: will retry later"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm limita los envíos: se reintentará más tarde"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm limita gli invii: nuovo tentativo più tardi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmが送信を制限しています。後で再試行します"
+          }
+        }
+      }
+    },
     "Le design d'origine, translucide et sobre." : {
       "localizations" : {
         "en" : {
@@ -1593,6 +1789,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ワールドミュージック"
+          }
+        }
+      }
+    },
+    "Non connecté à Last.fm" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not connected to Last.fm"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No conectado a Last.fm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non connesso a Last.fm"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmに接続されていません"
           }
         }
       }
@@ -2101,6 +2325,34 @@
         }
       }
     },
+    "Radios (Wi‑Fi)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radio stations (Wi‑Fi)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radios (Wi‑Fi)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radio (Wi‑Fi)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ラジオ（Wi‑Fi）"
+          }
+        }
+      }
+    },
     "Rock et métal" : {
       "localizations" : {
         "en" : {
@@ -2125,6 +2377,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ロックとメタル"
+          }
+        }
+      }
+    },
+    "Réponse inattendue de Last.fm" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unexpected response from Last.fm"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Respuesta inesperada de Last.fm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risposta inattesa da Last.fm"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmから予期しない応答"
           }
         }
       }
@@ -2213,6 +2493,34 @@
         }
       }
     },
+    "Saisissez la clé d'API et le shared secret Last.fm" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your Last.fm API key and shared secret"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce la clave de API y el shared secret de Last.fm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci la chiave API e lo shared secret di Last.fm"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmのAPIキーとShared Secretを入力してください"
+          }
+        }
+      }
+    },
     "Salon (démo)" : {
       "localizations" : {
         "en" : {
@@ -2237,6 +2545,90 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "リビング（デモ）"
+          }
+        }
+      }
+    },
+    "Session Last.fm expirée : reconnectez-vous" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fm session expired: please sign in again"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La sesión de Last.fm ha caducado: vuelve a conectarte"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessione Last.fm scaduta: ricollegati"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmのセッションが期限切れです。再接続してください"
+          }
+        }
+      }
+    },
+    "Signature refusée : vérifiez le shared secret Last.fm" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signature rejected: check your Last.fm shared secret"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma rechazada: comprueba el shared secret de Last.fm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma rifiutata: controlla lo shared secret di Last.fm"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "署名が拒否されました。Last.fmのShared Secretを確認してください"
+          }
+        }
+      }
+    },
+    "Spotify Connect, TIDAL Connect…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spotify Connect, TIDAL Connect…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spotify Connect, TIDAL Connect…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spotify Connect, TIDAL Connect…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spotify Connect、TIDAL Connect…"
           }
         }
       }
@@ -2381,6 +2773,34 @@
         }
       }
     },
+    "Trousseau : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keychain: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Llavero: %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portachiavi: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーチェーン：%@"
+          }
+        }
+      }
+    },
     "Volume : %@" : {
       "localizations" : {
         "en" : {
@@ -2489,6 +2909,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTTP応答なし"
+          }
+        }
+      }
+    },
+    "Écoutes ignorées par Last.fm : %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrobbles ignored by Last.fm: %lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproducciones ignoradas por Last.fm: %lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascolti ignorati da Last.fm: %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last.fmに無視された再生：%lld"
           }
         }
       }

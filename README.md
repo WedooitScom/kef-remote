@@ -51,6 +51,7 @@ tracking. It comes in two flavours:
 - **Standby mode** in every design, with a big power button to wake the speakers.
 - **Light and dark mode** follow macOS (some designs, like Analog Hi-Fi and Immersive Artwork, are always dark).
 - **Automatic discovery** of KEF speakers on your network (Bonjour), or type the IP address yourself.
+- **Last.fm scrobbling** (optional): what plays on your speakers is sent to your Last.fm profile, with your own API key.
 - **Demo mode** to try the whole app without speakers.
 
 ## Gallery
@@ -125,6 +126,25 @@ Then drag `build/KEF Remote.app` into your **Applications** folder (the script d
 2. Pick your speaker in the list of KEF speakers found on the network, or enter its IP address in Settings (<kbd>⌘,</kbd>).
 3. Favourite radios are stored in `~/Library/Application Support/KEF Remote/favorites.json`
    (same format as the web client; use **Import…** to bring yours over).
+
+**Last.fm scrobbling (optional)**
+
+1. Create your own API account at [last.fm/api/account/create](https://www.last.fm/api/account/create)
+   (any application name; the callback URL can stay empty).
+2. In Settings › Last.fm, paste the **API key** and **shared secret**, click **Save**, then **Connect to Last.fm**:
+   your browser opens the Last.fm authorization page; allow KEF Remote, then click **I've allowed it**
+   (the app also checks by itself every few seconds).
+3. Choose which sources are scrobbled (radios, AirPlay/Chromecast/UPnP, Spotify/TIDAL Connect…; physical inputs
+   are off by default). Uncheck services that already scrobble on their own.
+
+Your API key, shared secret and session key are stored **only in the macOS Keychain** (service
+`fr.wedooit.kefremote.lastfm`), never in the repository, a config file or UserDefaults; **Disconnect** removes the
+session. No key ships with the app. Nothing is sent when artist and title are not reliable (for example a radio that
+only shows its own name), and never in demo mode. Scrobbles that cannot be sent (offline) wait in
+`~/Library/Application Support/KEF Remote/lastfm-queue.json` (artist, title, album, time only) and are retried later.
+A track is scrobbled when it lasts more than 30 s and has been played for half its length or 4 minutes; a radio title
+after 4 minutes, or when the next title starts after at least 30 s. For development, `LASTFM_API_KEY` /
+`LASTFM_API_SECRET` environment variables are used when the Keychain has no key.
 
 <details>
 <summary><strong>Keyboard shortcuts</strong></summary>
@@ -318,6 +338,8 @@ for 0.9.3), while the macOS app reimplements the protocol natively in Swift (`ma
 Everything stays on your local network. KEF Remote talks only to your speakers (and, for station logos and
 radio streams, to the services your speaker already uses). No account, no analytics, no telemetry.
 Your speaker address and favourite stations are stored locally on your Mac (or next to the web server).
+The only exception is Last.fm scrobbling, off until you connect your own Last.fm account: then the artist, title,
+album and listening time of what plays are sent to Last.fm, and nothing else.
 
 ## Disclaimer
 

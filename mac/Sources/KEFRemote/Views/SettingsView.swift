@@ -1,7 +1,7 @@
 import KEFKit
 import SwiftUI
 
-/// Réglages (⌘,) : présentation, adresse de l'enceinte, découverte Bonjour, favoris.
+/// Réglages (⌘,) : présentation, adresse de l'enceinte, découverte Bonjour, Last.fm, favoris.
 struct SettingsView: View {
     @Environment(AppModel.self) private var model
     @AppStorage(AppDesign.storageKey) private var designRaw = AppDesign.defaultDesign.rawValue
@@ -111,6 +111,8 @@ struct SettingsView: View {
                 Text("Au premier lancement, macOS demande l'autorisation d'accéder au réseau local : elle est nécessaire pour piloter l'enceinte.")
                     .font(.caption).foregroundStyle(.secondary)
             }
+
+            LastFMSettingsSection(scrobbler: model.scrobbler, isDemo: model.isDemo)
 
             Section("Radios favorites") {
                 LabeledContent("Fichier") {

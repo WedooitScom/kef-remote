@@ -17,6 +17,7 @@ passer par le client web Python du dossier parent.
   Éditorial, Baladeur, Rétro pixel, Néon 80), cf. [Designs](#designs).
 - « À l'écoute » (Centre de contrôle) et touches média du clavier.
 - Découverte Bonjour des enceintes + saisie manuelle de l'IP.
+- Scrobbling Last.fm (facultatif, avec votre propre clé d'API), cf. [Last.fm](#lastfm).
 - Mode démo sans enceinte.
 - Interface en français, anglais, espagnol, italien et japonais, cf. [Langues](#langues).
 
@@ -106,6 +107,56 @@ faites clic droit › Ouvrir.
    Pour récupérer celles du client web : menu ⋯ › « Importer… » (ou Réglages,
    ou menu Radios) et choisissez son `favorites.json`. Le mode démo utilise un
    fichier séparé, `favorites-demo.json`.
+
+## Last.fm
+
+Scrobbling facultatif de ce que joue l'enceinte, avec **votre propre** clé d'API Last.fm
+(aucune clé n'est fournie avec l'app ni présente dans le dépôt) :
+
+1. Créez un compte d'API sur <https://www.last.fm/api/account/create> (nom
+   d'application libre, URL de rappel inutile).
+2. Réglages › Last.fm : collez la **clé d'API** et le **shared secret**, « Enregistrer »,
+   puis « Se connecter à Last.fm ». Le navigateur ouvre la page d'autorisation de
+   Last.fm ; autorisez KEF Remote puis cliquez sur « J'ai autorisé » (l'app sonde
+   aussi `auth.getSession` toutes les 5 s pendant 5 minutes).
+3. Choisissez les sources envoyées (« Sources concernées »). Par défaut : radios,
+   AirPlay / Chromecast / UPnP et Spotify / TIDAL Connect ; les entrées physiques
+   (Bluetooth, TV, optique, coaxiale, analogique, USB) sont désactivées. Décochez les
+   services qui scrobblent déjà eux-mêmes.
+
+**Identifiants** : clé d'API, shared secret, clé de session et nom d'utilisateur sont
+dans le **Trousseau** de macOS (mots de passe génériques, service
+`fr.wedooit.kefremote.lastfm`), jamais dans UserDefaults, un fichier ou le dépôt.
+« Se déconnecter » efface la session du Trousseau. En développement, les variables
+d'environnement `LASTFM_API_KEY` / `LASTFM_API_SECRET` servent de repli si le
+Trousseau n'a pas de clé (jamais de fichier). L'app étant signée ad hoc, macOS peut
+redemander l'accès au Trousseau après une recompilation.
+
+**Règles** (`ScrobbleTracker`, temps de lecture réellement observé, pauses exclues) :
+
+- `track.updateNowPlaying` quand un nouveau morceau commence à jouer ;
+- morceau de durée connue : `track.scrobble` s'il dure plus de 30 s, dès qu'il a été
+  écouté la moitié de sa durée ou 4 minutes (le premier des deux) ;
+- radio / flux sans durée : après 4 minutes d'écoute du même titre, ou quand le titre
+  suivant commence sur le même flux après au moins 30 s d'écoute ; changer de
+  station, arrêter ou changer de source n'envoie rien sous 4 minutes ;
+- un morceau n'est envoyé qu'une fois tant qu'il reste le morceau en cours ;
+  `timestamp` = début de la lecture (UTC) ; un écart entre deux observations compte
+  au plus 60 s (veille du Mac) ; un morceau interrompu plus de 30 minutes est oublié ;
+- rien n'est envoyé sans artiste **et** titre fiables : titre ou artiste égal au nom
+  de la station, URL, valeurs de remplissage (« Unknown », « - »…). Sur une radio
+  sans artiste, « Artiste - Titre » est découpé.
+
+**File hors ligne** : les scrobbles non envoyés attendent dans
+`~/Library/Application Support/KEF Remote/lastfm-queue.json` (artiste, titre, album,
+durée, timestamp : rien de secret), envoyés par lots de 50. Panne réseau, erreur 5xx
+ou codes 8, 11, 16, 29 : nouvel essai après 1 min, puis 2, 4… jusqu'à 30 min. Code 9
+(session invalide) : session effacée, la file attend la reconnexion. Codes 10, 13, 26
+(clé ou secret refusés) : la file attend la correction. Autres erreurs : lot abandonné.
+Plus de 14 jours : abandonné (Last.fm le refuserait). Réglages › Last.fm affiche le
+dernier scrobble, le nombre en attente et la dernière erreur.
+
+**Mode démo** : jamais d'appel à Last.fm, ni de lecture du Trousseau.
 
 ## Raccourcis
 
@@ -227,6 +278,10 @@ mac/
 │   ├── KEFParser.swift      analyse des réponses (lecteur, controls, événements, stations)
 │   ├── Transport.swift      décisions pause/stop/reprise et zapping précédent/suivant
 │   ├── FavoritesStore.swift favoris JSON (écriture atomique, import)
+│   ├── LastFM.swift         client Last.fm (signature api_sig MD5, auth desktop, nowPlaying, scrobble)
+│   ├── LastFMStorage.swift  identifiants dans le Trousseau, file hors ligne (JSON)
+│   ├── LastFMScrobbler.swift  suivi de l'enceinte, envois, nouveaux essais, état pour les Réglages
+│   ├── Scrobbling.swift     règles de scrobbling, sources concernées, métadonnées fiables
 │   ├── SpeakerDiscovery.swift  NWBrowser (_airplay, _raop, _googlecast, _http) + résolution IPv4
 │   ├── AppDesign.swift      designs, géométrie des molettes (Hi-Fi, Baladeur), couleur dominante
 │   ├── PixelArt.swift       Rétro pixel : police bitmap, icônes, échelle entière, défilement, géométrie du poste
@@ -271,7 +326,11 @@ Points d'API (relevés sur une LS50 Wireless II, firmware V41192) :
   (fond neutre). Le vumètre Hi-Fi est décoratif (l'enceinte ne fournit pas de
   niveau audio). Dans les captures `--snapshot`, les matériaux translucides
   apparaissent opaques.
-- Mode démo : stations et pistes fictives ; aucune requête réseau vers l'enceinte.
+- Mode démo : stations et pistes fictives ; aucune requête réseau vers l'enceinte ni vers Last.fm.
+- Last.fm : seul le temps observé par l'app compte (un morceau commencé avant le
+  lancement de l'app n'est compté qu'à partir de là) ; un même morceau rejoué
+  immédiatement (répétition) n'est envoyé qu'une fois. Le flux d'autorisation réel
+  n'a pas pu être testé automatiquement (tests sur transport factice).
 - Signature ad hoc : chaque nouvelle compilation change l'empreinte du binaire et
   macOS peut redemander l'autorisation « réseau local ».
 - Modèles autres que la LS50 Wireless II : sources déduites du « release text »,

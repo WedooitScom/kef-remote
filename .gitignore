@@ -6,3 +6,9 @@ config.json
 favorites.json
 .ruff_cache/
 .DS_Store
+
+# Identifiants : jamais dans le dépôt (Last.fm : Trousseau macOS uniquement)
+.env
+.env.*
+*.secrets
+lastfm*.json

@@ -11,6 +11,8 @@ final class AppModel {
     let store = SpeakerStore()
     let favorites: FavoritesStore
     let discovery = SpeakerDiscovery()
+    /// Scrobbling Last.fm (identifiants dans le Trousseau ; jamais de réseau en démo).
+    let scrobbler: LastFMScrobbler
     let isDemo: Bool
     private(set) var host: String?
 
@@ -76,6 +78,14 @@ final class AppModel {
             favorites = FavoritesStore(fileURL: FavoritesStore.defaultURL(fileName: isDemo ? "favorites-demo.json" : "favorites.json"))
         }
 
+        if isDemo || Snapshotter.isRequested {
+            // Démo et captures : ni Trousseau, ni file sur disque, ni appel à Last.fm.
+            scrobbler = LastFMScrobbler(secrets: InMemorySecretStore(), queueURL: nil, defaults: nil,
+                                        environment: [:], networkAllowed: false)
+        } else {
+            scrobbler = LastFMScrobbler()
+        }
+
         let store = store
         explorer = RadioExplorerModel { location, from, count in
             try await store.browseRadios(location, from: from, count: count)
@@ -83,6 +93,7 @@ final class AppModel {
 
         connect()
         nowPlaying = NowPlayingBridge(model: self)
+        if scrobbler.networkAllowed { scrobbler.attach(to: store) }
         installKeyMonitor()
         if !isDemo && host == nil { discovery.start() }
         Snapshotter.scheduleIfRequested(model: self)
